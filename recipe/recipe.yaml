@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.30.0"
+  version: "1.31.0"
 
 package:
   name: sagemaker-serve
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sagemaker-serve/sagemaker_serve-${{ version }}.tar.gz
-  sha256: 7a1769dae8244c7e8a9ad7225603059a53435c7d2c4c8382c2364c176a7369de
+  sha256: b81e3de39cac168237ff44786731a5851959bbf9e1a5f5268583926bf1ba615f
 
 build:
   number: 0
